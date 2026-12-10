@@ -1,0 +1,15 @@
+/node_modules/
+/dist/
+/out-tsc/
+/.angular/
+/.validacao-retro/
+/.vscode/
+/coverage/
+/retro-games-entrega/
+/*.pdf
+/*.zip
+*.exe
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

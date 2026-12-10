@@ -1,0 +1,164 @@
+.titulo-lista {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-bottom: 20px;
+}
+
+.titulo-lista h1 {
+  margin: 0;
+}
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+}
+
+.campo-busca {
+  flex: 1 1 235px;
+  max-width: 360px;
+}
+
+.campo-categoria {
+  width: 190px;
+}
+
+.campo-colunas {
+  width: 146px;
+  margin-left: auto;
+}
+
+.limpar-filtros {
+  align-self: center;
+}
+
+.dica-rolagem {
+  display: none;
+}
+
+.tabela-rolagem {
+  --mat-table-background-color: #fff;
+  --mat-table-row-item-outline-color: #e3e5e8;
+  overflow-x: auto;
+  scroll-padding-inline-end: 120px;
+  border-block: 1px solid #e3e5e8;
+}
+
+.tabela-rolagem:focus-visible {
+  outline: 2px solid #205a90;
+  outline-offset: -2px;
+}
+
+.mat-mdc-header-row {
+  background: #f1f3f5;
+}
+
+.mat-mdc-header-cell {
+  font-weight: 600;
+}
+
+.mat-mdc-cell {
+  padding-block: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.mat-column-nome {
+  min-width: 155px;
+  font-weight: 600;
+}
+
+.mat-column-descricao {
+  min-width: 220px;
+  max-width: 400px;
+}
+
+.mat-column-preco,
+.mat-column-ano {
+  white-space: nowrap;
+}
+
+.mat-column-acoes {
+  width: 1%;
+  box-shadow: -1px 0 #e3e5e8;
+}
+
+.mat-mdc-header-cell.mat-column-acoes {
+  background: #f1f3f5;
+}
+
+.mat-mdc-cell.mat-column-acoes {
+  background: #fff;
+}
+
+.acoes {
+  display: flex;
+}
+
+.acoes button {
+  --mat-icon-button-state-layer-size: 44px;
+  --mat-icon-button-touch-target-size: 44px;
+}
+
+.acoes button:focus-visible {
+  outline: 2px solid #205a90;
+  outline-offset: -2px;
+}
+
+.editar {
+  --mat-icon-button-icon-color: #205a90;
+}
+
+.excluir {
+  --mat-icon-button-icon-color: #b3262b;
+}
+
+.acoes mat-icon {
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+}
+
+.estado-tabela {
+  padding: 24px 16px;
+  color: #4e5864;
+}
+
+mat-paginator {
+  --mat-paginator-container-background-color: #fff;
+  border-radius: 0 0 8px 8px;
+}
+
+@media (max-width: 600px) {
+  .campo-busca {
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .campo-categoria,
+  .campo-colunas {
+    flex: 1 1 120px;
+    width: auto;
+    margin-left: 0;
+  }
+
+  .dica-rolagem {
+    display: block;
+    margin: 0;
+    padding: 0 16px 12px;
+    color: #4e5864;
+    font-size: 13px;
+  }
+
+  .tabela-rolagem {
+    scroll-padding-inline-end: 104px;
+  }
+
+  .mat-column-acoes {
+    padding-inline: 8px;
+  }
+}

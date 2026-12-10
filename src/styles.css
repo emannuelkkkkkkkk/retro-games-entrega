@@ -1,0 +1,93 @@
+@font-face {
+  font-family: Roboto;
+  src: url('/assets/fonts/roboto.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Material Icons';
+  src: url('/assets/fonts/material-icons.woff2') format('woff2');
+  font-weight: 400;
+  font-display: block;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  color: #202833;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.material-icons {
+  font-family: 'Material Icons';
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  font-feature-settings: 'liga';
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: clamp(24px, 4vw, 30px);
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.painel {
+  background: #fff;
+  border: 1px solid #dddfe2;
+  border-radius: 8px;
+}
+
+.botao-primario {
+  --mat-button-filled-container-color: #205a90;
+  --mat-button-filled-label-text-color: #fff;
+}
+
+.botao-excluir {
+  --mat-button-filled-container-color: #b3262b;
+  --mat-button-filled-label-text-color: #fff;
+}
+
+app-lista-jogos .mat-sort-header-container:not(.mat-sort-header-sorted) .mat-sort-header-arrow {
+  opacity: 1;
+  transform: none;
+  animation: none;
+  color: #4e5864;
+}
+
+app-lista-jogos .mat-sort-header-container:not(.mat-sort-header-sorted) .mat-sort-header-arrow svg {
+  visibility: hidden;
+}
+
+app-lista-jogos .mat-sort-header-container:not(.mat-sort-header-sorted) .mat-sort-header-arrow::before,
+app-lista-jogos .mat-sort-header-container:not(.mat-sort-header-sorted) .mat-sort-header-arrow::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 2px;
+  border-inline: 4px solid transparent;
+}
+
+app-lista-jogos .mat-sort-header-container:not(.mat-sort-header-sorted) .mat-sort-header-arrow::before {
+  top: 1px;
+  border-bottom: 4px solid currentColor;
+}
+
+app-lista-jogos .mat-sort-header-container:not(.mat-sort-header-sorted) .mat-sort-header-arrow::after {
+  bottom: 1px;
+  border-top: 4px solid currentColor;
+}
+
+app-lista-jogos .mat-sort-header-container:focus-visible {
+  outline: 2px solid #205a90;
+  outline-offset: 2px;
+}

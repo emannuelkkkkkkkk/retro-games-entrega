@@ -1,0 +1,36 @@
+:host {
+  display: block;
+}
+
+.limite {
+  width: min(100% - 48px, 1180px);
+  margin-inline: auto;
+}
+
+.cabecalho {
+  background: #293b50;
+  color: #fff;
+  padding: 0;
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.conteudo {
+  padding-block: 36px;
+}
+
+@media (max-width: 600px) {
+  .limite {
+    width: calc(100% - 32px);
+  }
+
+  .conteudo {
+    padding-block: 24px;
+  }
+}

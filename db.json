@@ -1,0 +1,166 @@
+{
+  "jogos": [
+    {
+      "nome": "Super Mario World",
+      "descricao": "Mario de capa, Yoshi e um monte de saídas secretas pelo mapa.",
+      "categoria": "Plataforma",
+      "console": "Super Nintendo",
+      "ano": 1990,
+      "preco": 129.9,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "nome": "Sonic the Hedgehog",
+      "descricao": "O primeiro Sonic do Mega Drive. Começa em Green Hill, pegando argolas.",
+      "preco": 89.9,
+      "categoria": "Plataforma",
+      "console": "Mega Drive",
+      "ano": 1991
+    },
+    {
+      "id": 3,
+      "nome": "Resident Evil 2",
+      "descricao": "Leon e Claire tentam escapar de Raccoon City e acabam na mesma delegacia.",
+      "preco": 149.9,
+      "categoria": "Terror",
+      "console": "PlayStation",
+      "ano": 1998
+    },
+    {
+      "id": 4,
+      "nome": "Tekken 3",
+      "descricao": "Luta em 3D com Jin e Xiaoyu. Também tem o modo Tekken Force.",
+      "preco": 99.9,
+      "categoria": "Luta",
+      "console": "PlayStation",
+      "ano": 1998
+    },
+    {
+      "id": 5,
+      "nome": "Chrono Trigger",
+      "descricao": "Começa numa feira e vira uma viagem no tempo, da pré-história até o futuro.",
+      "preco": 219.9,
+      "categoria": "RPG",
+      "console": "Super Nintendo",
+      "ano": 1995
+    },
+    {
+      "id": 6,
+      "nome": "Mortal Kombat II",
+      "descricao": "Foi nesse que Kitana, Mileena e Baraka entraram na série.",
+      "preco": 109.9,
+      "categoria": "Luta",
+      "console": "Super Nintendo",
+      "ano": 1994
+    },
+    {
+      "id": 7,
+      "nome": "Super Mario 64",
+      "descricao": "Mario pula nos quadros do castelo e sai atrás das estrelas.",
+      "preco": 179.9,
+      "categoria": "Plataforma",
+      "console": "Nintendo 64",
+      "ano": 1996
+    },
+    {
+      "id": 8,
+      "nome": "Donkey Kong Country",
+      "descricao": "Donkey Kong e Diddy atrás das bananas roubadas, com direito a carrinho de mina.",
+      "preco": 119.9,
+      "categoria": "Plataforma",
+      "console": "Super Nintendo",
+      "ano": 1994
+    },
+    {
+      "id": 9,
+      "nome": "Street Fighter II",
+      "descricao": "Lutas de um contra um com Ryu, Chun-Li e companhia.",
+      "preco": 94.9,
+      "categoria": "Luta",
+      "console": "Super Nintendo",
+      "ano": 1992
+    },
+    {
+      "id": 10,
+      "nome": "Castlevania: Symphony of the Night",
+      "descricao": "Alucard ganha novos poderes e volta a partes do castelo que antes estavam fechadas.",
+      "preco": 189.9,
+      "categoria": "Ação",
+      "console": "PlayStation",
+      "ano": 1997
+    },
+    {
+      "id": 11,
+      "nome": "The Legend of Zelda: Ocarina of Time",
+      "descricao": "Link explora Hyrule quando criança e volta aos mesmos lugares já adulto.",
+      "preco": 199.9,
+      "categoria": "Aventura",
+      "console": "Nintendo 64",
+      "ano": 1998
+    },
+    {
+      "id": 12,
+      "nome": "Final Fantasy VII",
+      "descricao": "Começa em Midgar, com Cloud ajudando a Avalanche a atacar os reatores da Shinra.",
+      "preco": 159.9,
+      "categoria": "RPG",
+      "console": "PlayStation",
+      "ano": 1997
+    },
+    {
+      "id": 13,
+      "nome": "Streets of Rage 2",
+      "descricao": "Pancadaria de rua pra jogar sozinho ou em dupla. A missão é resgatar o Adam.",
+      "preco": 104.9,
+      "categoria": "Ação",
+      "console": "Mega Drive",
+      "ano": 1992
+    },
+    {
+      "id": 14,
+      "nome": "Mario Kart 64",
+      "descricao": "Corridas com cascos e bananas, com tela dividida para até quatro pessoas.",
+      "preco": 139.9,
+      "categoria": "Corrida",
+      "console": "Nintendo 64",
+      "ano": 1996
+    },
+    {
+      "id": 15,
+      "nome": "Mega Man X",
+      "descricao": "Dá pra escolher a ordem das fases e achar peças pra melhorar a armadura do X.",
+      "preco": 124.9,
+      "categoria": "Plataforma",
+      "console": "Super Nintendo",
+      "ano": 1993
+    },
+    {
+      "nome": "Crash Bandicoot TwinInsanity",
+      "descricao": "Crash Bandicoot Twinsanity (PS2)\n\nO quinto jogo da série Crash Bandicoot, desenvolvido pela Traveller's Tales e publicado pela Vivendi Universal Games em 2004.\n\nNesta aventura, Crash e Cortex (Dr. Neo Cortex) são acidentalmente transformados em gêmeos idênticos. O jogador alterna entre os dois personagens — Crash nos níveis de plataforma e Cortex nos de ação — enquanto ambos tentam se libertar de um feitiço do feiticeiro Malaka.",
+      "categoria": "Plataforma",
+      "console": "Playstation 2 e XBOX",
+      "ano": 2004,
+      "preco": 44.9,
+      "id": 16
+    },
+    {
+      "nome": "ZELDA REMAKE",
+      "descricao": "2026 REMAKE DO ZELDA",
+      "categoria": "Aventura",
+      "console": "NINTENDO SWITCH",
+      "ano": 2026,
+      "preco": 230,
+      "id": 17
+    },
+    {
+      "nome": "F-Zero",
+      "descricao": "Jogo de Corrida Futurista",
+      "categoria": "Corrida",
+      "console": "Super Nintendo",
+      "ano": 1990,
+      "preco": 79.9,
+      "id": 18
+    }
+  ]
+}

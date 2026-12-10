@@ -1,0 +1,61 @@
+<section aria-labelledby="titulo-form">
+  <h1 id="titulo-form">{{ id === null ? 'Novo jogo' : 'Editar jogo' }}</h1>
+
+  <div class="painel">
+    @if (carregando) {
+      <p role="status">Carregando jogo…</p>
+    } @else if (erroAoCarregar) {
+      <p role="status">Não foi possível carregar o jogo.</p>
+      <button mat-stroked-button type="button" (click)="onCancel()">Voltar à lista</button>
+    } @else {
+      <form #formulario [formGroup]="form" (ngSubmit)="onSubmit(formulario)">
+        <mat-form-field appearance="outline" subscriptSizing="dynamic" class="campo-amplo">
+          <mat-label>Nome</mat-label>
+          <input matInput formControlName="nome" />
+          <mat-error>Informe o nome do jogo.</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" subscriptSizing="dynamic" class="campo-amplo">
+          <mat-label>Descrição</mat-label>
+          <textarea matInput formControlName="descricao" rows="3"></textarea>
+          <mat-error>Informe uma descrição.</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" subscriptSizing="dynamic">
+          <mat-label>Categoria</mat-label>
+          <mat-select formControlName="categoria">
+            @for (categoria of categorias; track categoria) {
+              <mat-option [value]="categoria">{{ categoria }}</mat-option>
+            }
+          </mat-select>
+          <mat-error>Selecione uma categoria.</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" subscriptSizing="dynamic">
+          <mat-label>Console</mat-label>
+          <input matInput formControlName="console" />
+          <mat-error>Informe o console.</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" subscriptSizing="dynamic">
+          <mat-label>Ano de lançamento</mat-label>
+          <input matInput type="number" inputmode="numeric" formControlName="ano" />
+          <mat-error>Informe um ano inteiro entre {{ anoMinimo }} e {{ anoAtual }}.</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" subscriptSizing="dynamic">
+          <mat-label>Preço (R$)</mat-label>
+          <input matInput type="number" inputmode="decimal" step="0.01" formControlName="preco" />
+          <mat-error>Informe um valor de R$ 0,00 ou mais, com até dois decimais.</mat-error>
+        </mat-form-field>
+
+        <div class="acoes campo-amplo">
+          <button mat-stroked-button type="button" [disabled]="salvando" (click)="onCancel()">Cancelar</button>
+          <button mat-flat-button type="submit" class="botao-primario" [disabled]="salvando">
+            {{ salvando ? 'Salvando…' : 'Salvar' }}
+          </button>
+        </div>
+      </form>
+    }
+  </div>
+</section>

@@ -1,0 +1,40 @@
+section {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.painel {
+  padding: 24px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.campo-amplo {
+  grid-column: 1 / -1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+  .painel {
+    padding: 16px;
+  }
+
+  form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
